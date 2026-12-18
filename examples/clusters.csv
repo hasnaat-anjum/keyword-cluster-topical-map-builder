@@ -1,0 +1,62 @@
+keyword,cluster,cluster_id,intent,intent_modifier,volume,difficulty,cpc,current_url,position,page_type,slug,priority,grade
+espresso machine,espresso machine,1,commercial,,49500.0,68.0,1.92,https://example.com/espresso-machines,7.0,Comparison page,espresso-machine,77.2,A
+best espresso machine,espresso machine,1,commercial,best,33100.0,62.0,1.85,https://example.com/best-espresso-machines,4.0,Comparison page,espresso-machine,77.2,A
+espresso maker,espresso machine,1,commercial,,22200.0,60.0,1.5,,,Comparison page,espresso-machine,77.2,A
+espresso beans,espresso machine,1,commercial,,18100.0,44.0,0.75,,,Comparison page,espresso-machine,77.2,A
+espresso machine reviews,espresso machine,1,commercial,reviews,12100.0,55.0,1.4,https://example.com/espresso-machine-reviews,9.0,Comparison page,espresso-machine,77.2,A
+espresso vs coffee,espresso machine,1,commercial,vs,9900.0,33.0,0.3,,,Comparison page,espresso-machine,77.2,A
+best espresso machine under 500,espresso machine,1,commercial,best,8100.0,44.0,1.25,,,Comparison page,espresso-machine,77.2,A
+top espresso machines,espresso machine,1,commercial,top,6600.0,58.0,1.6,,,Comparison page,espresso-machine,77.2,A
+espresso machine accessories,espresso machine,1,commercial,,5400.0,36.0,0.6,,,Comparison page,espresso-machine,77.2,A
+cheap espresso machine,cheap espresso machine,2,transactional,cheap,9900.0,41.0,0.95,,,Product page,cheap-espresso-machine,75.5,A
+buy espresso machine,cheap espresso machine,2,transactional,buy,5400.0,52.0,2.1,,,Product page,cheap-espresso-machine,75.5,A
+espresso machine price,cheap espresso machine,2,transactional,price,4400.0,47.0,1.75,,,Product page,cheap-espresso-machine,75.5,A
+espresso machine for sale,cheap espresso machine,2,transactional,for sale,3600.0,49.0,2.3,,,Product page,cheap-espresso-machine,75.5,A
+affordable espresso machine,cheap espresso machine,2,transactional,affordable,2900.0,35.0,0.8,,,Product page,cheap-espresso-machine,75.5,A
+coffee grinder,coffee grinder,3,commercial,,33100.0,61.0,1.3,,,Comparison page,coffee-grinder,68.9,B
+best coffee grinder,coffee grinder,3,commercial,best,27100.0,57.0,1.45,https://example.com/best-coffee-grinders,5.0,Comparison page,coffee-grinder,68.9,B
+burr coffee grinder,coffee grinder,3,commercial,,12100.0,48.0,1.1,,,Comparison page,coffee-grinder,68.9,B
+coffee grinder reviews,coffee grinder,3,commercial,reviews,6600.0,50.0,1.05,,,Comparison page,coffee-grinder,68.9,B
+what is espresso,what is espresso,4,informational,what,27100.0,42.0,0.35,,,Pillar guide,what-is-espresso,68.7,B
+difference between espresso and coffee,what is espresso,4,informational,difference between,4400.0,26.0,0.22,,,Pillar guide,what-is-espresso,68.7,B
+why is my espresso sour,what is espresso,4,informational,why,1900.0,18.0,0.15,,,Pillar guide,what-is-espresso,68.7,B
+espresso extraction guide,what is espresso,4,informational,guide,1300.0,21.0,0.2,,,Pillar guide,what-is-espresso,68.7,B
+french press coffee maker,french press coffee maker,5,commercial,,12100.0,45.0,0.85,,,Comparison page,french-press-coffee-maker,68.6,B
+best french press,french press coffee maker,5,commercial,best,9900.0,43.0,0.8,,,Comparison page,french-press-coffee-maker,68.6,B
+aeropress vs french press,french press coffee maker,5,commercial,vs,3600.0,28.0,0.35,,,Comparison page,french-press-coffee-maker,68.6,B
+coffee subscription box,coffee subscription box,6,commercial,,6600.0,46.0,1.35,,,Category / buying guide,coffee-subscription-box,67.7,B
+best coffee subscription,coffee subscription box,6,commercial,best,5400.0,44.0,1.28,,,Category / buying guide,coffee-subscription-box,67.7,B
+espresso tamper,espresso tamper,7,commercial,,8100.0,38.0,0.58,,,Category / buying guide,espresso-tamper,67.5,B
+best espresso tamper,espresso tamper,7,commercial,best,2900.0,30.0,0.52,,,Category / buying guide,espresso-tamper,67.5,B
+buy coffee grinder,buy coffee grinder,8,transactional,buy,2900.0,45.0,1.8,,,Product page,buy-coffee-grinder,67.5,B
+coffee grinder price,buy coffee grinder,8,transactional,price,1900.0,39.0,1.4,,,Product page,buy-coffee-grinder,67.5,B
+pour over coffee dripper,pour over coffee dripper,9,commercial,,6600.0,39.0,0.7,,,Category / buying guide,pour-over-coffee-dripper,66.7,B
+best pour over coffee maker,pour over coffee dripper,9,commercial,best,5400.0,41.0,0.78,,,Category / buying guide,pour-over-coffee-dripper,66.7,B
+cold brew coffee maker,cold brew coffee maker,10,commercial,,14800.0,47.0,1.05,,,Category / buying guide,cold-brew-coffee-maker,66.6,B
+best cold brew maker,cold brew coffee maker,10,commercial,best,8100.0,42.0,0.95,,,Category / buying guide,cold-brew-coffee-maker,66.6,B
+coffee beans near me,coffee beans near me,11,local,near me,12100.0,34.0,0.65,,,Local landing page,coffee-beans-near-me,66.0,B
+buy coffee beans online,buy coffee beans online,12,transactional,buy,6600.0,40.0,1.15,,,Product page,buy-coffee-beans-online,65.7,B
+how to clean an espresso machine,how to clean an espresso machine,13,informational,how,9900.0,29.0,0.3,,,Pillar guide,how-to-clean-an-espresso-machine,65.2,B
+espresso machine cleaning guide,how to clean an espresso machine,13,informational,guide,2400.0,24.0,0.25,,,Pillar guide,how-to-clean-an-espresso-machine,65.2,B
+how to make cold brew at home,how to make cold brew at home,14,informational,how,22200.0,37.0,0.38,,,Pillar guide,how-to-make-cold-brew-at-home,65.1,B
+cold brew recipe,how to make cold brew at home,14,informational,recipe,18100.0,34.0,0.3,,,Pillar guide,how-to-make-cold-brew-at-home,65.1,B
+how to make espresso at home,how to make cold brew at home,14,informational,how,14800.0,36.0,0.4,,,Pillar guide,how-to-make-cold-brew-at-home,65.1,B
+whole bean coffee,whole bean coffee,15,commercial,,22200.0,52.0,0.9,,,Category / buying guide,whole-bean-coffee,65.0,B
+best coffee beans for espresso,whole bean coffee,15,commercial,best,14800.0,46.0,0.85,,,Category / buying guide,whole-bean-coffee,65.0,B
+cappuccino vs latte,cappuccino vs latte,16,commercial,vs,12100.0,32.0,0.28,,,Comparison page,cappuccino-vs-latte,65.0,B
+best burr grinder for espresso,best burr grinder for espresso,17,commercial,best,8100.0,43.0,1.2,,,Category / buying guide,best-burr-grinder-for-espresso,65.0,B
+how to grind coffee beans,how to grind coffee beans,18,informational,how,12100.0,31.0,0.28,,,Pillar guide,how-to-grind-coffee-beans,64.5,B
+coffee grind size chart,how to grind coffee beans,18,informational,chart,8100.0,27.0,0.24,,,Pillar guide,how-to-grind-coffee-beans,64.5,B
+aeropress coffee maker,aeropress coffee maker,19,commercial,,9900.0,44.0,0.82,,,Category / buying guide,aeropress-coffee-maker,64.1,B
+espresso grind size,espresso grind size,20,commercial,,5400.0,25.0,0.26,,,Category / buying guide,espresso-grind-size,64.0,B
+how to make latte art,how to make latte art,21,informational,how,18100.0,35.0,0.32,,,Pillar guide,how-to-make-latte-art,63.9,B
+latte art tutorial,how to make latte art,21,informational,tutorial,6600.0,29.0,0.25,,,Pillar guide,how-to-make-latte-art,63.9,B
+espresso bar near me,espresso bar near me,22,local,near me,4400.0,30.0,0.7,,,Local landing page,espresso-bar-near-me,63.6,B
+how to use an espresso machine,how to use an espresso machine,23,informational,how,18100.0,38.0,0.45,https://example.com/how-to-use-espresso-machine,3.0,Pillar guide,how-to-use-an-espresso-machine,63.3,B
+how to use a french press,how to use an espresso machine,23,informational,how,14800.0,33.0,0.27,,,Pillar guide,how-to-use-an-espresso-machine,63.3,B
+what is a flat white,what is a flat white,24,informational,what,9900.0,30.0,0.26,,,FAQ page,what-is-a-flat-white,62.4,B
+how to make pour over coffee,how to make pour over coffee,25,informational,how,12100.0,31.0,0.29,,,Pillar guide,how-to-make-pour-over-coffee,62.3,B
+how to steam milk for latte,how to steam milk for latte,26,informational,how,8100.0,27.0,0.23,,,Pillar guide,how-to-steam-milk-for-latte,62.1,B
+coffee shop near me,coffee shop near me,27,local,near me,90500.0,55.0,0.95,,,Local landing page,coffee-shop-near-me,61.9,B
+best latte art pitcher,best latte art pitcher,28,commercial,best,2400.0,28.0,0.55,,,Category / buying guide,best-latte-art-pitcher,60.9,B
+milk frothing guide,milk frothing guide,29,informational,guide,2900.0,22.0,0.2,,,Pillar guide,milk-frothing-guide,58.8,C
